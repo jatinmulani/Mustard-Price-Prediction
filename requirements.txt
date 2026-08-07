@@ -5,3 +5,4 @@ mlflow
 joblib
 seaborn
 matplotlib
+streamlit

@@ -1,0 +1,32 @@
+version: "3.8"
+
+services:
+  mustard-backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: mustard-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    networks:
+      - mustard-network
+    restart: always
+
+  mustard-frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: mustard-frontend
+    ports:
+      - "8501:8501"
+    depends_on:
+      - mustard-backend
+    networks:
+      - mustard-network
+    restart: always
+
+networks:
+  mustard-network:
+    driver: bridge

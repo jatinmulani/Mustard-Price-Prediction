@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/User/OneDrive/Desktop/mustard_price_prediction model/mlruns/1/models/m-0702de0da001407f944759f35f427b56/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.1
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.15.1
+model_id: m-0702de0da001407f944759f35f427b56
+model_size_bytes: 13021
+model_uuid: m-0702de0da001407f944759f35f427b56
+prompts: null
+run_id: d80261de49234277a63d3f0c79d93691
+utc_time_created: '2026-08-07 06:12:42.759457'
